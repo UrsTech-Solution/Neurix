@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8fafc" />
+
+  <title>Privacy Policy | Neurix</title>
+
+  <meta
+    name="description"
+    content="Read the Neurix Privacy Policy. Learn how Neurix protects your privacy and handles your gameplay data."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --background: #f8fafc;
+      --surface: rgba(255,255,255,0.94);
+      --primary: #172033;
+      --muted: #64748b;
+      --border: #e8edf2;
+      --accent: #10b981;
+      --danger: #ef4444;
+      --blue: #3b82f6;
+      --orange: #f59e0b;
+      --shadow: 0 8px 28px rgba(15, 23, 42, 0.045);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--background);
+      color: var(--primary);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Decorative background */
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.24;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    body::before {
+      background: #d1fae5;
+      top: -250px;
+      right: -200px;
+    }
+
+    body::after {
+      background: #dbeafe;
+      bottom: -300px;
+      left: -200px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 850px;
+      margin: auto;
+      padding: 35px 22px 50px;
+    }
+
+    /* Header */
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      background: #172033;
+      color: white;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .header-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      background: white;
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      border-radius: 30px;
+    }
+
+    /* Hero */
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 25px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .hero-icon {
+      flex-shrink: 0;
+      width: 60px;
+      height: 60px;
+      background: #d1fae5;
+      color: #10b981;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      font-size: 29px;
+    }
+
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 23px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      letter-spacing: -0.6px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    /* Policy Cards */
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .policy-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+    }
+
+    .card-heading {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 14px;
+    }
+
+    .card-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      background: #eff6ff;
+      color: #3b82f6;
+      font-size: 20px;
+    }
+
+    .card-icon.green {
+      background: #d1fae5;
+      color: #059669;
+    }
+
+    .card-icon.red {
+      background: #fee2e2;
+      color: #ef4444;
+    }
+
+    .card-icon.orange {
+      background: #fef3c7;
+      color: #d97706;
+    }
+
+    .card-icon.blue {
+      background: #dbeafe;
+      color: #2563eb;
+    }
+
+    .card-heading h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .policy-card p {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    /* Contact */
+
+    .email {
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .email:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      padding: 22px 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .updated {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .footer-brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .footer-note {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 7px;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 22px 15px 35px;
+      }
+
+      .hero {
+        padding: 20px;
+        gap: 14px;
+      }
+
+      .hero-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 24px;
+      }
+
+      .hero h1 {
+        font-size: 19px;
+      }
+
+      .hero p {
+        font-size: 12px;
+      }
+
+      .policy-card {
+        padding: 18px;
+        border-radius: 19px;
+      }
+
+      .card-heading h2 {
+        font-size: 15px;
+      }
+
+      .policy-card p {
+        font-size: 13px;
+      }
+
+      .brand-name {
+        font-size: 17px;
+      }
+
+      .header-label {
+        font-size: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- Header -->
+
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">N</div>
+        <div class="brand-name">NEURIX</div>
+      </div>
+
+      <div class="header-label">
+        PRIVACY & SECURITY
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+
+    <section class="hero">
+      <div class="hero-icon">🛡</div>
+
+      <div>
+        <h1>Your Privacy Matters</h1>
+        <p>
+          Neurix is offline-first. We do not sell, rent,
+          or monetize your personal data.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 1 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon">ⓘ</div>
+        <h2>1. Overview & Commitment</h2>
+      </div>
+
+      <p>
+        Neurix is designed as an offline mathematical puzzle
+        experience. You can enjoy classic puzzles, sequence
+        challenges, and daily brain workouts without creating
+        a centralized social account or sharing personal
+        identifying information.
+      </p>
+    </section>
+
+    <!-- Section 2 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon">▤</div>
+        <h2>2. Information We Collect</h2>
+      </div>
+
+      <p>
+        We do not collect names, email addresses, phone numbers,
+        or contacts. The app only processes gameplay progress,
+        high scores, coins, XP, and daily streaks locally on
+        your device to maintain your puzzle progression.
+      </p>
+    </section>
+
+    <!-- Section 3 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon">▣</div>
+        <h2>3. Local Storage</h2>
+      </div>
+
+      <p>
+        Your gameplay state (completed level IDs, stars earned,
+        sound/haptic preferences, and streak data) is saved
+        directly in your device's private sandboxed storage
+        using SharedPreferences. This data never leaves your
+        device unless backed up by your operating system.
+      </p>
+    </section>
+
+    <!-- Section 4 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon red">⌫</div>
+        <h2>4. Account & Data Deletion</h2>
+      </div>
+
+      <p>
+        You have the full right to delete all of your data at
+        any time. Simply navigate to
+        <strong>Settings &gt; Delete Account & Data</strong>
+        to permanently erase all saved progress, coins, stars,
+        streaks, and preferences from your device. Once deleted,
+        this action cannot be undone.
+      </p>
+    </section>
+
+    <!-- Section 5 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon">☁</div>
+        <h2>5. Third-Party Services</h2>
+      </div>
+
+      <p>
+        The application may interact with standard platform
+        services provided by Google Play Services or Apple App
+        Store for basic platform integrity and font delivery
+        (Google Fonts). We do not embed behavioral tracking SDKs
+        or ad networks that monitor your activity across other apps.
+      </p>
+    </section>
+
+    <!-- Section 6 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon orange">♧</div>
+        <h2>6. Children's Privacy (COPPA)</h2>
+      </div>
+
+      <p>
+        Neurix is suitable for general audiences and families
+        of all ages. We do not knowingly collect personal
+        information from children under the age of 13 in
+        compliance with the Children's Online Privacy
+        Protection Act (COPPA).
+      </p>
+    </section>
+
+    <!-- Section 7 -->
+
+    <section class="policy-card">
+      <div class="card-heading">
+        <div class="card-icon blue">✉</div>
+        <h2>7. Contact Us</h2>
+      </div>
+
+      <p>
+        If you have questions about this Privacy Policy or
+        wish to provide feedback regarding your data, please
+        contact the development team at
+
+        <a
+          class="email"
+          href="mailto:tarangsrivastava09@gmail.com"
+        >
+          tarangsrivastava09@gmail.com
+        </a>.
+      </p>
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+      <p class="updated">
+        Last Updated: November 2026 · Version 1.0.0
+      </p>
+
+      <div class="footer-brand">
+        NEURIX
+      </div>
+
+      <p class="footer-note">
+        © 2026 Neurix. All rights reserved.
+      </p>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>
